@@ -106,8 +106,7 @@ My expertise lies in bridging the gap between **Development** and **Operations**
 
 ## 📈 Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prathmesh0717n&theme=tokyo-night&hide_border=true"/>
-
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=prathmesh0717&theme=tokyo-night&hide_border=true"/>
 ---
 
 ## 🐍 Contribution Snake
