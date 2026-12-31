@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Ketan%20Dhadve&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=DevOps%20Engineer%20%7C%20Cloud%20Enthusiast%20%7C%20Automation%20Expert&descAlignY=62&descSize=18&descColor=a5b4fc"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Prathmesh%20Karale&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=DevOps%20Engineer%20%7C%20Cloud%20Enthusiast%20%7C%20Automation%20Expert&descAlignY=62&descSize=18&descColor=a5b4fc"/>
 </p>
 
 <h1 align="center">👋 Hi, I'm Prathmesh Karale</h1>
