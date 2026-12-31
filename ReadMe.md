@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=2000&color=0ea5e9&center=true&width=760&lines=DevOps+Engineer+%7C+EBOT+TECHNOSOFT.;AWS+%7C+Docker+%7C+Kubernetes+%7C+Terraform+%7C+Jenkins;CI%2FCD+Pipeline+Builder;Automate+Everything+%E2%99%BE%EF%B8%8F" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=2000&color=0ea5e9&center=true&width=760&lines=DevOps+Engineer+%7C+EBOT+TECHNOSOFT;AWS+%7C+Docker+%7C+Kubernetes+%7C+Terraform+%7C+Jenkins;CI%2FCD+Pipeline+Builder;Automate+Everything+%E2%99%BE%EF%B8%8F" />
 </p>
 
 
