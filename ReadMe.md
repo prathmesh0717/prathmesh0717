@@ -113,7 +113,7 @@ My expertise lies in bridging the gap between **Development** and **Operations**
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://github.com/prathmesh0717/prathmesh0717blob/output/github-contribution-grid-snake.svg" />
+  <img src="https://github.com/prathmesh0717/prathmesh0717/blob/output/github-contribution-grid-snake.svg" />
 </p>
 
 ---
